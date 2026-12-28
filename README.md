@@ -1,6 +1,6 @@
 # beam-trace
 
-Plot deflection along a cantilever under multiple point loads.
+Calculate deflection along a cantilever under multiple point loads.
 
 Use metres, newtons and flexural rigidity EI in N m². Loads are [distance from clamp, signed force]. Linear Euler–Bernoulli superposition assumes a slender prismatic beam and small displacements.
 
